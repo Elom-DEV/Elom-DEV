@@ -3,7 +3,7 @@
 
 <div align="center">
 
-<img src="hello world cover github.gif" width="100%" alt="GitHub Banner"/>
+
 
 # Hi there, I'm Hicham Elotmani 👋
 
