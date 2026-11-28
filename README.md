@@ -3,12 +3,12 @@
 </p>
 
 <h1 align="center">Hi 👋, I'm ELOTMANI HICHAM </h1>
-<h3 align="center">"Future Software Engineer"</h3>
+<h3 align="center">" Software Engineer | Java & Spring Boot | QA Engineer | Functional & Automated Testing"</h3>
 <img align="right" alt="Coding" width="400" src="https://media.giphy.com/media/ve43TyDQ3B4me7d22z/giphy.gif">
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=elom-dev&label=Profile%20views&color=0e75b6&style=flat" alt="elom-dev" /> </p>
 
-- 🌱 I’m currently learning **Java Sprinboot & React js**
+- 🌱 I’m currently preparing for the ISTQB Certified Tester – Foundation Level (CTFL) certification.
 
 - 📫 How to reach me **contact@elotmani.pro**
 
